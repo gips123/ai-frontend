@@ -1,0 +1,142 @@
+{
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "sections": [
+    {
+      "id": "header",
+      "type": "header",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "width": 1920,
+        "height": 200
+      },
+      "background": {
+        "color": "#8B5CF6"
+      },
+      "components": [
+        {
+          "id": "logo",
+          "type": "image",
+          "position": {
+            "x": 60,
+            "y": 60,
+            "width": 120,
+            "height": 40
+          },
+          "styles": {
+            "backgroundColor": "#FFFFFF"
+          }
+        }
+      ]
+    },
+    {
+      "id": "main",
+      "type": "main",
+      "position": {
+        "x": 0,
+        "y": 200,
+        "width": 1920,
+        "height": 880
+      },
+      "background": {
+        "color": "#F5F5F5"
+      },
+      "components": [
+        {
+          "id": "login-card",
+          "type": "card",
+          "position": {
+            "x": 760,
+            "y": 250,
+            "width": 400,
+            "height": 500
+          },
+          "styles": {
+            "backgroundColor": "#FFFFFF",
+            "borderRadius": "rounded-lg"
+          },
+          "components": [
+            {
+              "id": "title",
+              "type": "text",
+              "content": "Login",
+              "position": {
+                "x": 50,
+                "y": 40,
+                "width": 300,
+                "height": 40
+              },
+              "styles": {
+                "fontSize": "text-2xl",
+                "fontWeight": "bold"
+              }
+            },
+            {
+              "id": "email-input",
+              "type": "input",
+              "position": {
+                "x": 50,
+                "y": 120,
+                "width": 300,
+                "height": 48
+              },
+              "placeholder": "Email",
+              "styles": {
+                "borderRadius": "rounded"
+              }
+            },
+            {
+              "id": "password-input",
+              "type": "input",
+              "position": {
+                "x": 50,
+                "y": 190,
+                "width": 300,
+                "height": 48
+              },
+              "placeholder": "Password",
+              "styles": {
+                "borderRadius": "rounded"
+              }
+            },
+            {
+              "id": "login-button",
+              "type": "button",
+              "content": "Login",
+              "position": {
+                "x": 50,
+                "y": 270,
+                "width": 300,
+                "height": 48
+              },
+              "styles": {
+                "backgroundColor": "#8B5CF6",
+                "color": "#FFFFFF",
+                "borderRadius": "rounded"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "colorPalette": {
+    "primary": "#8B5CF6",
+    "background": "#F5F5F5",
+    "white": "#FFFFFF",
+    "gray": "#E0E0E0"
+  },
+  "typography": {
+    "title": {
+      "size": "text-2xl",
+      "weight": "bold"
+    },
+    "body": {
+      "size": "text-base",
+      "weight": "regular"
+    }
+  }
+}

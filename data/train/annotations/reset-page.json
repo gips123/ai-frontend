@@ -1,0 +1,46 @@
+{
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "sections": [
+    {
+      "id": "header",
+      "type": "header",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "width": 1920,
+        "height": 324
+      },
+      "background": {
+        "color": "#2F80ED"
+      },
+      "components": []
+    },
+    {
+      "id": "main-content",
+      "type": "main",
+      "position": {
+        "x": 0,
+        "y": 324,
+        "width": 1920,
+        "height": 756
+      },
+      "background": {
+        "color": "#FFFFFF"
+      },
+      "components": []
+    }
+  ],
+  "colorPalette": {
+    "primary": "#2F80ED",
+    "white": "#FFFFFF"
+  },
+  "typography": {
+    "title": {
+      "size": "text-2xl",
+      "weight": "bold"
+    }
+  }
+}

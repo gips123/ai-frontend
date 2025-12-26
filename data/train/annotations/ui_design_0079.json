@@ -1,0 +1,133 @@
+{
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "sections": [
+    {
+      "id": "header",
+      "type": "header",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "width": 1920,
+        "height": 80
+      },
+      "background": {
+        "color": "#FFFFFF"
+      },
+      "components": []
+    },
+    {
+      "id": "main",
+      "type": "main",
+      "position": {
+        "x": 0,
+        "y": 80,
+        "width": 1920,
+        "height": 1000
+      },
+      "background": {
+        "color": "#F9FAFB"
+      },
+      "components": [
+        {
+          "id": "profile-card",
+          "type": "card",
+          "position": {
+            "x": 100,
+            "y": 150,
+            "width": 800,
+            "height": 600
+          },
+          "styles": {
+            "backgroundColor": "#FFFFFF",
+            "borderRadius": "rounded-lg"
+          },
+          "components": [
+            {
+              "id": "avatar",
+              "type": "image",
+              "position": {
+                "x": 50,
+                "y": 50,
+                "width": 120,
+                "height": 120
+              },
+              "styles": {
+                "borderRadius": "circle"
+              }
+            },
+            {
+              "id": "info_0",
+              "type": "text",
+              "position": {
+                "x": 50,
+                "y": 200,
+                "width": 700,
+                "height": 40
+              },
+              "styles": {
+                "fontSize": "text-base"
+              }
+            },
+            {
+              "id": "info_1",
+              "type": "text",
+              "position": {
+                "x": 50,
+                "y": 260,
+                "width": 700,
+                "height": 40
+              },
+              "styles": {
+                "fontSize": "text-base"
+              }
+            },
+            {
+              "id": "info_2",
+              "type": "text",
+              "position": {
+                "x": 50,
+                "y": 320,
+                "width": 700,
+                "height": 40
+              },
+              "styles": {
+                "fontSize": "text-base"
+              }
+            },
+            {
+              "id": "info_3",
+              "type": "text",
+              "position": {
+                "x": 50,
+                "y": 380,
+                "width": 700,
+                "height": 40
+              },
+              "styles": {
+                "fontSize": "text-base"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "colorPalette": {
+    "primary": "#3B82F6",
+    "white": "#FFFFFF",
+    "gray": "#F9FAFB"
+  },
+  "typography": {
+    "title": {
+      "size": "text-2xl",
+      "weight": "bold"
+    },
+    "body": {
+      "size": "text-base",
+      "weight": "regular"
+    }
+  }
+}

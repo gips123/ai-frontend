@@ -1,0 +1,267 @@
+{
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "sections": [
+    {
+      "id": "sidebar",
+      "type": "nav",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "width": 250,
+        "height": 1080
+      },
+      "background": {
+        "color": "#F9FAFB"
+      },
+      "components": []
+    },
+    {
+      "id": "main",
+      "type": "main",
+      "position": {
+        "x": 250,
+        "y": 0,
+        "width": 1670,
+        "height": 1080
+      },
+      "background": {
+        "color": "#FFFFFF"
+      },
+      "components": [
+        {
+          "id": "setting_0",
+          "type": "card",
+          "position": {
+            "x": 40,
+            "y": 100,
+            "width": 1590,
+            "height": 80
+          },
+          "styles": {
+            "backgroundColor": "#FFFFFF",
+            "borderRadius": "rounded"
+          },
+          "components": [
+            {
+              "id": "label_0",
+              "type": "text",
+              "position": {
+                "x": 20,
+                "y": 20,
+                "width": 600,
+                "height": 20
+              },
+              "styles": {
+                "fontSize": "text-base",
+                "fontWeight": "bold"
+              }
+            },
+            {
+              "id": "input_0",
+              "type": "input",
+              "position": {
+                "x": 20,
+                "y": 50,
+                "width": 400,
+                "height": 20
+              },
+              "styles": {
+                "borderRadius": "rounded"
+              }
+            }
+          ]
+        },
+        {
+          "id": "setting_1",
+          "type": "card",
+          "position": {
+            "x": 40,
+            "y": 220,
+            "width": 1590,
+            "height": 80
+          },
+          "styles": {
+            "backgroundColor": "#FFFFFF",
+            "borderRadius": "rounded"
+          },
+          "components": [
+            {
+              "id": "label_1",
+              "type": "text",
+              "position": {
+                "x": 20,
+                "y": 20,
+                "width": 600,
+                "height": 20
+              },
+              "styles": {
+                "fontSize": "text-base",
+                "fontWeight": "bold"
+              }
+            },
+            {
+              "id": "input_1",
+              "type": "input",
+              "position": {
+                "x": 20,
+                "y": 50,
+                "width": 400,
+                "height": 20
+              },
+              "styles": {
+                "borderRadius": "rounded"
+              }
+            }
+          ]
+        },
+        {
+          "id": "setting_2",
+          "type": "card",
+          "position": {
+            "x": 40,
+            "y": 340,
+            "width": 1590,
+            "height": 80
+          },
+          "styles": {
+            "backgroundColor": "#FFFFFF",
+            "borderRadius": "rounded"
+          },
+          "components": [
+            {
+              "id": "label_2",
+              "type": "text",
+              "position": {
+                "x": 20,
+                "y": 20,
+                "width": 600,
+                "height": 20
+              },
+              "styles": {
+                "fontSize": "text-base",
+                "fontWeight": "bold"
+              }
+            },
+            {
+              "id": "input_2",
+              "type": "input",
+              "position": {
+                "x": 20,
+                "y": 50,
+                "width": 400,
+                "height": 20
+              },
+              "styles": {
+                "borderRadius": "rounded"
+              }
+            }
+          ]
+        },
+        {
+          "id": "setting_3",
+          "type": "card",
+          "position": {
+            "x": 40,
+            "y": 460,
+            "width": 1590,
+            "height": 80
+          },
+          "styles": {
+            "backgroundColor": "#FFFFFF",
+            "borderRadius": "rounded"
+          },
+          "components": [
+            {
+              "id": "label_3",
+              "type": "text",
+              "position": {
+                "x": 20,
+                "y": 20,
+                "width": 600,
+                "height": 20
+              },
+              "styles": {
+                "fontSize": "text-base",
+                "fontWeight": "bold"
+              }
+            },
+            {
+              "id": "input_3",
+              "type": "input",
+              "position": {
+                "x": 20,
+                "y": 50,
+                "width": 400,
+                "height": 20
+              },
+              "styles": {
+                "borderRadius": "rounded"
+              }
+            }
+          ]
+        },
+        {
+          "id": "setting_4",
+          "type": "card",
+          "position": {
+            "x": 40,
+            "y": 580,
+            "width": 1590,
+            "height": 80
+          },
+          "styles": {
+            "backgroundColor": "#FFFFFF",
+            "borderRadius": "rounded"
+          },
+          "components": [
+            {
+              "id": "label_4",
+              "type": "text",
+              "position": {
+                "x": 20,
+                "y": 20,
+                "width": 600,
+                "height": 20
+              },
+              "styles": {
+                "fontSize": "text-base",
+                "fontWeight": "bold"
+              }
+            },
+            {
+              "id": "input_4",
+              "type": "input",
+              "position": {
+                "x": 20,
+                "y": 50,
+                "width": 400,
+                "height": 20
+              },
+              "styles": {
+                "borderRadius": "rounded"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "colorPalette": {
+    "primary": "#3B82F6",
+    "white": "#FFFFFF",
+    "gray": "#F9FAFB"
+  },
+  "typography": {
+    "title": {
+      "size": "text-xl",
+      "weight": "bold"
+    },
+    "body": {
+      "size": "text-base",
+      "weight": "regular"
+    }
+  }
+}

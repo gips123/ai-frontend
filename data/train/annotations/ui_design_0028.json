@@ -1,0 +1,119 @@
+{
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "sections": [
+    {
+      "id": "sidebar",
+      "type": "nav",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "width": 250,
+        "height": 1080
+      },
+      "background": {
+        "color": "#1F2937"
+      },
+      "components": []
+    },
+    {
+      "id": "header",
+      "type": "header",
+      "position": {
+        "x": 250,
+        "y": 0,
+        "width": 1670,
+        "height": 80
+      },
+      "background": {
+        "color": "#FFFFFF"
+      },
+      "components": []
+    },
+    {
+      "id": "main",
+      "type": "main",
+      "position": {
+        "x": 250,
+        "y": 80,
+        "width": 1670,
+        "height": 1000
+      },
+      "background": {
+        "color": "#FFFFFF"
+      },
+      "components": [
+        {
+          "id": "card_0",
+          "type": "card",
+          "position": {
+            "x": 290,
+            "y": 120,
+            "width": 400,
+            "height": 150
+          },
+          "styles": {
+            "backgroundColor": "#3B82F6"
+          }
+        },
+        {
+          "id": "card_1",
+          "type": "card",
+          "position": {
+            "x": 740,
+            "y": 120,
+            "width": 400,
+            "height": 150
+          },
+          "styles": {
+            "backgroundColor": "#10B981"
+          }
+        },
+        {
+          "id": "card_2",
+          "type": "card",
+          "position": {
+            "x": 290,
+            "y": 320,
+            "width": 400,
+            "height": 150
+          },
+          "styles": {
+            "backgroundColor": "#F59E0B"
+          }
+        },
+        {
+          "id": "card_3",
+          "type": "card",
+          "position": {
+            "x": 740,
+            "y": 320,
+            "width": 400,
+            "height": 150
+          },
+          "styles": {
+            "backgroundColor": "#EF4444"
+          }
+        }
+      ]
+    }
+  ],
+  "colorPalette": {
+    "primary": "#3B82F6",
+    "secondary": "#10B981",
+    "dark": "#1F2937",
+    "white": "#FFFFFF"
+  },
+  "typography": {
+    "title": {
+      "size": "text-xl",
+      "weight": "bold"
+    },
+    "body": {
+      "size": "text-base",
+      "weight": "regular"
+    }
+  }
+}

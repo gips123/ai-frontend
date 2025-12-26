@@ -1,0 +1,140 @@
+{
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "sections": [
+    {
+      "id": "hero",
+      "type": "header",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "width": 1920,
+        "height": 600
+      },
+      "background": {
+        "color": "#14B8A6"
+      },
+      "components": [
+        {
+          "id": "nav",
+          "type": "nav",
+          "position": {
+            "x": 60,
+            "y": 40,
+            "width": 1800,
+            "height": 60
+          },
+          "styles": {
+            "backgroundColor": "#FFFFFF",
+            "opacity": "0.1"
+          }
+        },
+        {
+          "id": "hero-title",
+          "type": "text",
+          "content": "Welcome",
+          "position": {
+            "x": 660,
+            "y": 200,
+            "width": 600,
+            "height": 60
+          },
+          "styles": {
+            "color": "#FFFFFF",
+            "fontSize": "text-4xl",
+            "fontWeight": "bold"
+          }
+        },
+        {
+          "id": "hero-subtitle",
+          "type": "text",
+          "content": "Get started today",
+          "position": {
+            "x": 760,
+            "y": 300,
+            "width": 400,
+            "height": 40
+          },
+          "styles": {
+            "color": "#FFFFFF",
+            "fontSize": "text-lg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "features",
+      "type": "main",
+      "position": {
+        "x": 0,
+        "y": 600,
+        "width": 1920,
+        "height": 480
+      },
+      "background": {
+        "color": "#FFFFFF"
+      },
+      "components": [
+        {
+          "id": "feature_0",
+          "type": "card",
+          "position": {
+            "x": 200,
+            "y": 50,
+            "width": 400,
+            "height": 200
+          },
+          "styles": {
+            "backgroundColor": "#F3F4F6",
+            "borderRadius": "rounded-lg"
+          }
+        },
+        {
+          "id": "feature_1",
+          "type": "card",
+          "position": {
+            "x": 700,
+            "y": 50,
+            "width": 400,
+            "height": 200
+          },
+          "styles": {
+            "backgroundColor": "#F3F4F6",
+            "borderRadius": "rounded-lg"
+          }
+        },
+        {
+          "id": "feature_2",
+          "type": "card",
+          "position": {
+            "x": 1200,
+            "y": 50,
+            "width": 400,
+            "height": 200
+          },
+          "styles": {
+            "backgroundColor": "#F3F4F6",
+            "borderRadius": "rounded-lg"
+          }
+        }
+      ]
+    }
+  ],
+  "colorPalette": {
+    "primary": "#14B8A6",
+    "white": "#FFFFFF",
+    "gray": "#F3F4F6"
+  },
+  "typography": {
+    "title": {
+      "size": "text-4xl",
+      "weight": "bold"
+    },
+    "subtitle": {
+      "size": "text-lg",
+      "weight": "regular"
+    }
+  }
+}

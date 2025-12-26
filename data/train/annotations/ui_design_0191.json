@@ -1,0 +1,149 @@
+{
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "sections": [
+    {
+      "id": "header",
+      "type": "header",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "width": 1920,
+        "height": 100
+      },
+      "background": {
+        "color": "#2563EB"
+      },
+      "components": []
+    },
+    {
+      "id": "main",
+      "type": "main",
+      "position": {
+        "x": 0,
+        "y": 100,
+        "width": 1920,
+        "height": 980
+      },
+      "background": {
+        "color": "#F9FAFB"
+      },
+      "components": [
+        {
+          "id": "form-card",
+          "type": "card",
+          "position": {
+            "x": 660,
+            "y": 150,
+            "width": 600,
+            "height": 700
+          },
+          "styles": {
+            "backgroundColor": "#FFFFFF",
+            "borderRadius": "rounded-lg"
+          },
+          "components": [
+            {
+              "id": "field_0",
+              "type": "input",
+              "position": {
+                "x": 50,
+                "y": 60,
+                "width": 500,
+                "height": 48
+              },
+              "styles": {
+                "borderRadius": "rounded"
+              }
+            },
+            {
+              "id": "field_1",
+              "type": "input",
+              "position": {
+                "x": 50,
+                "y": 140,
+                "width": 500,
+                "height": 48
+              },
+              "styles": {
+                "borderRadius": "rounded"
+              }
+            },
+            {
+              "id": "field_2",
+              "type": "input",
+              "position": {
+                "x": 50,
+                "y": 220,
+                "width": 500,
+                "height": 48
+              },
+              "styles": {
+                "borderRadius": "rounded"
+              }
+            },
+            {
+              "id": "field_3",
+              "type": "input",
+              "position": {
+                "x": 50,
+                "y": 300,
+                "width": 500,
+                "height": 48
+              },
+              "styles": {
+                "borderRadius": "rounded"
+              }
+            },
+            {
+              "id": "field_4",
+              "type": "input",
+              "position": {
+                "x": 50,
+                "y": 380,
+                "width": 500,
+                "height": 48
+              },
+              "styles": {
+                "borderRadius": "rounded"
+              }
+            },
+            {
+              "id": "submit-button",
+              "type": "button",
+              "content": "Submit",
+              "position": {
+                "x": 50,
+                "y": 460,
+                "width": 500,
+                "height": 48
+              },
+              "styles": {
+                "backgroundColor": "#2563EB",
+                "color": "#FFFFFF",
+                "borderRadius": "rounded"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "colorPalette": {
+    "primary": "#2563EB",
+    "background": "#F9FAFB",
+    "white": "#FFFFFF"
+  },
+  "typography": {
+    "title": {
+      "size": "text-xl",
+      "weight": "bold"
+    },
+    "body": {
+      "size": "text-base",
+      "weight": "regular"
+    }
+  }
+}
